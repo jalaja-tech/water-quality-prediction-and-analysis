@@ -185,7 +185,7 @@ This dataset only measures 9 chemical and physical metrics and omits critical bi
 
 1. Click the badge below to launch the notebook directly in **Google Colab**:
    <br/>
-   [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/water-quality-prediction-analysis/blob/main/Water_Quality_Prediction_and_Analysis.ipynb)
+   [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jalaja-tech/water-quality-prediction-and-analysis/blob/main/Water_Quality_Prediction_and_Analysis.ipynb)
 2. Upload `water_potability.csv` into the left **Files** panel in Colab.
 3. Click **`Runtime` → `Run all`** to generate all EDA charts, evaluation tables, and the exported `water_potability_best_model.joblib` file.
 
