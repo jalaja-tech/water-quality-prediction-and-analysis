@@ -81,7 +81,7 @@ The model trains on `water_potability.csv`, mapping **9 numerical water measurem
 
 ## ML Pipeline Architecture
 
-mermaid
+```mermaid
 flowchart LR
     A[water_potability.csv] --> B[EDA & Duplicate Check]
     B --> C[Stratified 80/20 Split]
@@ -100,7 +100,6 @@ flowchart LR
     style H fill:#f39c12,stroke:#b9770e,color:#fff
 
 ---
-
 
 ## Results & Visual Outputs
 
