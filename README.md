@@ -16,8 +16,6 @@
     </a>
     <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
     <img src="https://img.shields.io/badge/Scikit--Learn-ML%20Pipelines-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn"/>
-    <img src="https://img.shields.io/badge/VOIS%20%26%20Edunet-AICTE%20Batch%202-E60000?style=for-the-badge&logo=vodafone&logoColor=white" alt="VOIS Internship"/>
-    <img src="https://img.shields.io/badge/Status-Completed-2ECC71?style=for-the-badge" alt="Status"/>
   </p>
 
   <!-- QUICK NAVIGATION BAR -->
