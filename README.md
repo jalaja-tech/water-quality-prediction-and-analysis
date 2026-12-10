@@ -1,6 +1,6 @@
 <!-- ==================== HEADER WAVE BANNER ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:023e8a,50:0096c7,100:48cae4&height=220&section=header&text=Water%20Quality%20Prediction&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=End-to-End%20Machine%20Learning%20Classification&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:023e8a,50:0096c7,100:48cae4&height=220&section=header&text=Water%20Quality%20Prediction%20and%20Analysis&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=End-to-End%20Machine%20Learning%20Classification&descAlignY=58&descSize=18" width="100%" />
 
   <!-- ANIMATED TYPING SUBTITLE -->
   <a href="https://git.io/typing-svg">
