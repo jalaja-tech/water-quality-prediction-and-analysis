@@ -1,6 +1,6 @@
 <!-- ==================== HEADER WAVE BANNER ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:023e8a,50:0096c7,100:48cae4&height=220&section=header&text=Water%20Quality%20Prediction&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=End-to-End%20Machine%20Learning%20Classification&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:023e8a,50:0096c7,100:48cae4&height=220&section=header&text=Water%20Quality%20Prediction%20and%20Analysis&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=End-to-End%20Machine%20Learning%20Classification&descAlignY=58&descSize=18" width="100%" />
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0096C7&center=true&vCenter=true&width=760&lines=Predicting+Drinking+Water+Potability+with+Machine+Learning;Leak-Free+Scikit-Learn+Pipelines+and+Visual+EDA;Built+in+Google+Colab+by+Jalaja+Sunil+Borkar" alt="Typing SVG" />
@@ -93,62 +93,49 @@ flowchart LR
 ```
 ---
 
----
-
 ## Results & Visual Outputs
 
 ### 1. Data Exploration & Missing Values Audit
-<div align="center">
-  <img src="images/1_data_exploration.png" alt="Data Exploration and Missing Values" width="85%" />
-  <p><i>Dataset dimensions, missing value percentages (Sulfate, pH, Trihalomethanes), and target class distribution.</i></p>
-</div>
+
+| Dataset Shape & Column Info | Missing Values & Target Class Distribution |
+| :---: | :---: |
+| ![Data Exploration Part A](img/1_data_exploration_a.png) | ![Data Exploration Part B](img/1_data_exploration_b.png) |
+
+---
 
 ### 2. Exploratory Data Analysis (EDA)
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <b>Class Balance & Missing Feature Counts</b><br/><br/>
-      <img src="images/2_class_balance_missing.png" alt="Class Balance and Missing Values Chart" width="100%" />
-    </td>
-    <td align="center" width="50%">
-      <b>Feature Correlation Heatmap</b><br/><br/>
-      <img src="images/3_correlation_heatmap.png" alt="Feature Correlation Heatmap" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <b>Feature Distributions Across All 9 Metrics</b><br/><br/>
-      <img src="images/4_feature_distributions.png" alt="Feature Distributions" width="100%" />
-    </td>
-    <td align="center" width="50%">
-      <b>Class-Wise Parameter Boxplots</b><br/><br/>
-      <img src="images/5_potability_boxplots.png" alt="Potability Boxplots" width="100%" />
-    </td>
-  </tr>
-</table>
+
+| Class Balance & Missing Feature Counts | Feature Correlation Heatmap |
+| :---: | :---: |
+| ![Class Balance and Missing Values Chart](img/2_class_balance_missing.png) | ![Feature Correlation Heatmap](img/3_correlation_heatmap.png) |
+
+![Feature Distributions](img/4_feature_distributions.png)
+
+*Feature distributions across all nine water quality parameters.*
+
+| Class-Wise Parameter Boxplots (Part A) | Class-Wise Parameter Boxplots (Part B) |
+| :---: | :---: |
+| ![Potability Boxplots Part A](img/5_potability_boxplots_a.png) | ![Potability Boxplots Part B](img/5_potability_boxplots_b.png) |
+
+---
 
 ### 3. Model Evaluation & Confusion Matrices
-<div align="center">
-  <img src="images/6_confusion_matrices.png" alt="Confusion Matrices Comparison" width="95%" />
-  <p><i>Side-by-side Confusion Matrices for Logistic Regression, Decision Tree, and Random Forest on the unseen test split.</i></p>
-  <br/>
-  <img src="images/7_model_comparison_table.png" alt="Model Metrics Comparison Table" width="80%" />
-  <p><i>Test-set Accuracy, Precision, Recall, and F1-Score summary across all three classifiers.</i></p>
-</div>
+
+![Confusion Matrices Comparison](img/6_confusion_matrices.png)
+
+*Side-by-side Confusion Matrices for Logistic Regression, Decision Tree, and Random Forest on the unseen test split.*
+
+![Model Metrics Comparison Table](img/7_model_comparison_table.png)
+
+*Test-set Accuracy, Precision, Recall, and F1-Score summary across all three classifiers.*
+
+---
 
 ### 4. Feature Importance & Sample Water Prediction
-<table>
-  <tr>
-    <td align="center" width="55%">
-      <b>Random Forest Feature Importance</b><br/><br/>
-      <img src="images/8_feature_importance.png" alt="Random Forest Feature Importance" width="100%" />
-    </td>
-    <td align="center" width="45%">
-      <b>Sample Reading Inference & Model Export</b><br/><br/>
-      <img src="images/9_sample_prediction.png" alt="Sample Prediction Output" width="100%" />
-    </td>
-  </tr>
-</table>
+
+| Random Forest Feature Importance | Sample Reading Inference & Model Export |
+| :---: | :---: |
+| ![Random Forest Feature Importance](img/8_feature_importance.png) | ![Sample Prediction Output](img/9_sample_prediction.png) |
 
 ---
 
