@@ -99,7 +99,7 @@ flowchart LR
 
 | Dataset Shape & Column Info | Missing Values & Target Class Distribution |
 | :---: | :---: |
-| ![Data Exploration Part A](water-quality-prediction-and-analysis/images/1_data_exploration_a.png) | ![Data Exploration Part B](water-quality-prediction-and-analysis/images/1_data_exploration_b.png) |
+| ![Data Exploration Part A](https://github.com/jalaja-tech/water-quality-prediction-and-analysis/blob/main/images/1_data_exploration_a.png?raw=true) | ![Data Exploration Part B](https://github.com/jalaja-tech/water-quality-prediction-and-analysis/blob/main/images/1_data_exploration_b.png?raw=true) |
 
 ---
 
@@ -107,25 +107,25 @@ flowchart LR
 
 | Class Balance & Missing Feature Counts | Feature Correlation Heatmap |
 | :---: | :---: |
-| ![Class Balance and Missing Values Chart](water-quality-prediction-and-analysis/images/2_class_balance_missing.png) | ![Feature Correlation Heatmap](water-quality-prediction-and-analysis/images/3_correlation_heatmap.png) |
+| ![Class Balance and Missing Values Chart](https://github.com/jalaja-tech/water-quality-prediction-and-analysis/blob/main/images/2_class_balance_missing.png?raw=true) | ![Feature Correlation Heatmap](https://github.com/jalaja-tech/water-quality-prediction-and-analysis/blob/main/images/3_correlation_heatmap.png?raw=true) |
 
-![Feature Distributions](water-quality-prediction-and-analysis/images/4_feature_distributions.png)
+![Feature Distributions](https://github.com/jalaja-tech/water-quality-prediction-and-analysis/blob/main/images/4_feature_distributions.png?raw=true)
 
 *Feature distributions across all nine water quality parameters.*
 
 | Class-Wise Parameter Boxplots (Part A) | Class-Wise Parameter Boxplots (Part B) |
 | :---: | :---: |
-| ![Potability Boxplots Part A](water-quality-prediction-and-analysis/images/5_potability_boxplots_a.png) | ![Potability Boxplots Part B](water-quality-prediction-and-analysis/images/5_potability_boxplots_b.png) |
+| ![Potability Boxplots Part A](https://github.com/jalaja-tech/water-quality-prediction-and-analysis/blob/main/images/5_potability_boxplots_a.png?raw=true) | ![Potability Boxplots Part B](https://github.com/jalaja-tech/water-quality-prediction-and-analysis/blob/main/images/5_potability_boxplots_b.png?raw=true) |
 
 ---
 
 ### 3. Model Evaluation & Confusion Matrices
 
-![Confusion Matrices Comparison](water-quality-prediction-and-analysis/images/6_confusion_matrices.png)
+![Confusion Matrices Comparison](https://github.com/jalaja-tech/water-quality-prediction-and-analysis/blob/main/images/6_confusion_matrices.png?raw=true)
 
 *Side-by-side Confusion Matrices for Logistic Regression, Decision Tree, and Random Forest on the unseen test split.*
 
-![Model Metrics Comparison Table](water-quality-prediction-and-analysis/images/7_model_comparison_table.png)
+![Model Metrics Comparison Table](https://github.com/jalaja-tech/water-quality-prediction-and-analysis/blob/main/images/7_model_comparison_table.png?raw=true)
 
 *Test-set Accuracy, Precision, Recall, and F1-Score summary across all three classifiers.*
 
@@ -135,8 +135,8 @@ flowchart LR
 
 | Random Forest Feature Importance | Sample Reading Inference & Model Export |
 | :---: | :---: |
-| ![Random Forest Feature Importance](water-quality-prediction-and-analysis/images/8_feature_importance.png) | ![Sample Prediction Output](water-quality-prediction-and-analysis/images/9_sample_prediction.png) |
----
+| ![Random Forest Feature Importance](https://github.com/jalaja-tech/water-quality-prediction-and-analysis/blob/main/images/8_feature_importance.png?raw=true) | ![Sample Prediction Output](https://github.com/jalaja-tech/water-quality-prediction-and-analysis/blob/main/images/9_sample_prediction.png?raw=true) |
+
 
 ## Tech Stack
 
@@ -194,6 +194,6 @@ This dataset only measures 9 chemical and physical metrics and omits critical bi
 <!-- ==================== FOOTER WAVE BANNER ==================== -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:48cae4,50:0096c7,100:023e8a&height=120&section=footer" width="100%" />
-  <p>Developed with Python by <b>Jalaja Sunil Borkar</b> • Datta Meghe College of Engineering</p>
+  <p>Developed with Python by <b>Jalaja Sunil Borkar</b></p>
 </div>
 
