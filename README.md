@@ -1,17 +1,13 @@
 <!-- ==================== HEADER WAVE BANNER ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:023e8a,50:0096c7,100:48cae4&height=220&section=header&text=Water%20Quality%20Prediction%20and%20Analysis&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=End-to-End%20Machine%20Learning%20Classification&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:023e8a,50:0096c7,100:48cae4&height=220&section=header&text=Water%20Quality%20Prediction&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=End-to-End%20Machine%20Learning%20Classification&descAlignY=58&descSize=18" width="100%" />
 
-  <!-- ANIMATED TYPING SUBTITLE -->
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0096C7&center=true&vCenter=true&width=760&lines=Predicting+Drinking+Water+Potability+with+Machine+Learning;Leak-Free+Scikit-Learn+Pipelines+and+Visual+EDA;Built+in+Google+Colab+by+Jalaja+Sunil+Borkar" alt="Typing SVG" />
   </a>
 
-  <br/>
-
-  <!-- COLORFUL TOP BADGES -->
   <p>
-    <a href="https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/water-quality-prediction-analysis/blob/main/Water_Quality_Prediction_and_Analysis.ipynb">
+    <a href="https://colab.research.google.com/github/jalaja-tech/water-quality-prediction-and-analysis/blob/main/Water_Quality_Prediction_and_Analysis.ipynb">
       <img src="https://img.shields.io/badge/Open%20In-Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Open In Colab"/>
     </a>
     <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
@@ -20,13 +16,13 @@
     <img src="https://img.shields.io/badge/Status-Completed-2ECC71?style=for-the-badge" alt="Status"/>
   </p>
 
-  <!-- QUICK NAVIGATION BAR -->
   <p>
     <a href="#project-overview"><b>Overview</b></a> •
     <a href="#author"><b>Author</b></a> •
     <a href="#dataset-parameters"><b>Dataset</b></a> •
     <a href="#ml-pipeline-architecture"><b>Pipeline</b></a> •
     <a href="#results--visual-outputs"><b>Results</b></a> •
+    <a href="#tech-stack"><b>Tech Stack</b></a> •
     <a href="#key-observations--limitations"><b>Insights</b></a> •
     <a href="#run-in-google-colab"><b>Run Colab</b></a>
   </p>
@@ -49,14 +45,10 @@
 
 ## Author
 
-<table>
-  <tr>
-    <td><b>Name</b></td>
-    <td>Jalaja Sunil Borkar</td>
-    <td><b>College</b></td>
-    <td>Datta Meghe College of Engineering</td>
-  </tr>
-</table>
+| Field | Details |
+| :--- | :--- |
+| **Name** | Jalaja Sunil Borkar |
+| **College** | Datta Meghe College of Engineering |
 
 ---
 
@@ -98,6 +90,8 @@ flowchart LR
     style D fill:#48cae4,stroke:#0077b6,color:#000
     style F3 fill:#2ecc71,stroke:#1e8449,color:#fff
     style H fill:#f39c12,stroke:#b9770e,color:#fff
+```
+---
 
 ---
 
@@ -216,3 +210,4 @@ This dataset only measures 9 chemical and physical metrics and omits critical bi
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:48cae4,50:0096c7,100:023e8a&height=120&section=footer" width="100%" />
   <p>Developed with Python by <b>Jalaja Sunil Borkar</b> • Datta Meghe College of Engineering</p>
 </div>
+
