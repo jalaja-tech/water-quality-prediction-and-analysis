@@ -99,7 +99,7 @@ flowchart LR
 
 | Dataset Shape & Column Info | Missing Values & Target Class Distribution |
 | :---: | :---: |
-| ![Data Exploration Part A](img/1_data_exploration_a.png) | ![Data Exploration Part B](img/1_data_exploration_b.png) |
+| ![Data Exploration Part A](water-quality-prediction-and-analysis/images/1_data_exploration_a.png) | ![Data Exploration Part B](water-quality-prediction-and-analysis/images/1_data_exploration_b.png) |
 
 ---
 
@@ -107,25 +107,25 @@ flowchart LR
 
 | Class Balance & Missing Feature Counts | Feature Correlation Heatmap |
 | :---: | :---: |
-| ![Class Balance and Missing Values Chart](img/2_class_balance_missing.png) | ![Feature Correlation Heatmap](img/3_correlation_heatmap.png) |
+| ![Class Balance and Missing Values Chart](water-quality-prediction-and-analysis/images/2_class_balance_missing.png) | ![Feature Correlation Heatmap](water-quality-prediction-and-analysis/images/3_correlation_heatmap.png) |
 
-![Feature Distributions](img/4_feature_distributions.png)
+![Feature Distributions](water-quality-prediction-and-analysis/images/4_feature_distributions.png)
 
 *Feature distributions across all nine water quality parameters.*
 
 | Class-Wise Parameter Boxplots (Part A) | Class-Wise Parameter Boxplots (Part B) |
 | :---: | :---: |
-| ![Potability Boxplots Part A](img/5_potability_boxplots_a.png) | ![Potability Boxplots Part B](img/5_potability_boxplots_b.png) |
+| ![Potability Boxplots Part A](water-quality-prediction-and-analysis/images/5_potability_boxplots_a.png) | ![Potability Boxplots Part B](water-quality-prediction-and-analysis/images/5_potability_boxplots_b.png) |
 
 ---
 
 ### 3. Model Evaluation & Confusion Matrices
 
-![Confusion Matrices Comparison](img/6_confusion_matrices.png)
+![Confusion Matrices Comparison](water-quality-prediction-and-analysis/images/6_confusion_matrices.png)
 
 *Side-by-side Confusion Matrices for Logistic Regression, Decision Tree, and Random Forest on the unseen test split.*
 
-![Model Metrics Comparison Table](img/7_model_comparison_table.png)
+![Model Metrics Comparison Table](water-quality-prediction-and-analysis/images/7_model_comparison_table.png)
 
 *Test-set Accuracy, Precision, Recall, and F1-Score summary across all three classifiers.*
 
@@ -135,8 +135,7 @@ flowchart LR
 
 | Random Forest Feature Importance | Sample Reading Inference & Model Export |
 | :---: | :---: |
-| ![Random Forest Feature Importance](img/8_feature_importance.png) | ![Sample Prediction Output](img/9_sample_prediction.png) |
-
+| ![Random Forest Feature Importance](water-quality-prediction-and-analysis/images/8_feature_importance.png) | ![Sample Prediction Output](water-quality-prediction-and-analysis/images/9_sample_prediction.png) |
 ---
 
 ## Tech Stack
