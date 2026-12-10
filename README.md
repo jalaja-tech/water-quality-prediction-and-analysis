@@ -81,7 +81,7 @@ The model trains on `water_potability.csv`, mapping **9 numerical water measurem
 
 ## ML Pipeline Architecture
 
-```mermaid
+mermaid
 flowchart LR
     A[water_potability.csv] --> B[EDA & Duplicate Check]
     B --> C[Stratified 80/20 Split]
@@ -98,3 +98,122 @@ flowchart LR
     style D fill:#48cae4,stroke:#0077b6,color:#000
     style F3 fill:#2ecc71,stroke:#1e8449,color:#fff
     style H fill:#f39c12,stroke:#b9770e,color:#fff
+
+---
+
+
+## Results & Visual Outputs
+
+### 1. Data Exploration & Missing Values Audit
+<div align="center">
+  <img src="images/1_data_exploration.png" alt="Data Exploration and Missing Values" width="85%" />
+  <p><i>Dataset dimensions, missing value percentages (Sulfate, pH, Trihalomethanes), and target class distribution.</i></p>
+</div>
+
+### 2. Exploratory Data Analysis (EDA)
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>Class Balance & Missing Feature Counts</b><br/><br/>
+      <img src="images/2_class_balance_missing.png" alt="Class Balance and Missing Values Chart" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <b>Feature Correlation Heatmap</b><br/><br/>
+      <img src="images/3_correlation_heatmap.png" alt="Feature Correlation Heatmap" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <b>Feature Distributions Across All 9 Metrics</b><br/><br/>
+      <img src="images/4_feature_distributions.png" alt="Feature Distributions" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <b>Class-Wise Parameter Boxplots</b><br/><br/>
+      <img src="images/5_potability_boxplots.png" alt="Potability Boxplots" width="100%" />
+    </td>
+  </tr>
+</table>
+
+### 3. Model Evaluation & Confusion Matrices
+<div align="center">
+  <img src="images/6_confusion_matrices.png" alt="Confusion Matrices Comparison" width="95%" />
+  <p><i>Side-by-side Confusion Matrices for Logistic Regression, Decision Tree, and Random Forest on the unseen test split.</i></p>
+  <br/>
+  <img src="images/7_model_comparison_table.png" alt="Model Metrics Comparison Table" width="80%" />
+  <p><i>Test-set Accuracy, Precision, Recall, and F1-Score summary across all three classifiers.</i></p>
+</div>
+
+### 4. Feature Importance & Sample Water Prediction
+<table>
+  <tr>
+    <td align="center" width="55%">
+      <b>Random Forest Feature Importance</b><br/><br/>
+      <img src="images/8_feature_importance.png" alt="Random Forest Feature Importance" width="100%" />
+    </td>
+    <td align="center" width="45%">
+      <b>Sample Reading Inference & Model Export</b><br/><br/>
+      <img src="images/9_sample_prediction.png" alt="Sample Prediction Output" width="100%" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## Tech Stack
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Joblib-Model%20Export-2ECC71?style=for-the-badge" />
+</div>
+
+---
+
+## Key Observations & Limitations
+
+<details open>
+<summary><b>1. How Missing Values Are Handled Without Data Leakage</b></summary>
+<br/>
+Three columns contain missing values: <code>Sulfate</code> (~23.8%), <code>ph</code> (~15.0%), and <code>Trihalomethanes</code> (~4.9%). By placing <code>SimpleImputer(strategy="median")</code> inside a <code>scikit-learn</code> <code>Pipeline</code> fitted strictly after <code>train_test_split</code>, imputation medians are learned exclusively from training samples—preventing test-set leakage.
+</details>
+
+<details>
+<summary><b>2. Class Imbalance & Metric Selection</b></summary>
+<br/>
+The dataset has an uneven split (~61% Non-Potable <code>0</code> vs. ~39% Potable <code>1</code>). Using <code>class_weight="balanced"</code> and evaluating <b>Precision, Recall, F1-Score, and Confusion Matrices</b> ensures balanced potability detection rather than relying solely on raw accuracy.
+</details>
+
+<details>
+<summary><b>3. Top Influential Water Quality Features</b></summary>
+<br/>
+Because water parameters interact non-linearly, ensemble tree models (<b>Random Forest</b>) capture complex thresholds better than linear models, with <code>ph</code>, <code>Sulfate</code>, <code>Hardness</code>, <code>Solids</code>, and <code>Chloramines</code> ranking as the strongest predictors.
+</details>
+
+<details>
+<summary><b>4. Real-World Safety Disclaimer (Important)</b></summary>
+<br/>
+This dataset only measures 9 chemical and physical metrics and omits critical biological contaminants (such as <i>E. coli</i>, coliform bacteria, viruses, and heavy metals). Model outputs must be used strictly as an <b>early data-driven screening aid</b>—never as a substitute for certified laboratory water testing.
+</details>
+
+---
+
+## Run in Google Colab
+
+1. Click the badge below to launch the notebook directly in **Google Colab**:
+   <br/>
+   [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/water-quality-prediction-analysis/blob/main/Water_Quality_Prediction_and_Analysis.ipynb)
+2. Upload `water_potability.csv` into the left **Files** panel in Colab.
+3. Click **`Runtime` → `Run all`** to generate all EDA charts, evaluation tables, and the exported `water_potability_best_model.joblib` file.
+
+---
+
+<!-- ==================== FOOTER WAVE BANNER ==================== -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:48cae4,50:0096c7,100:023e8a&height=120&section=footer" width="100%" />
+  <p>Developed with Python by <b>Jalaja Sunil Borkar</b> • Datta Meghe College of Engineering</p>
+</div>
